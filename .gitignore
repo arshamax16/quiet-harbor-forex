@@ -1,0 +1,5 @@
+agent-credentials.json
+bot-state.json
+bot-log.jsonl
+output/
+__pycache__/
